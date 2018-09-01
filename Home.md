@@ -1,2 +1,2 @@
-Welcome to the webface wiki!
-![](https://github.com/terryyrliang/webface/blob/master/demo/demo.gif)
+Welcome to the webface wiki!\\
+[Demo Video](https://github.com/terryyrliang/webface/blob/master/demo/demo.mp4)
